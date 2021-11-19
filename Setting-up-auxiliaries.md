@@ -7,7 +7,7 @@ a file for local-specific environment variables
 ```
 DB_PORT=5432
 SERVER_PORT=5000
-HOST="http://localhost:5000"
+HOST="localhost"
 DB_USER=""
 DB_PASS=""
 DB_NAME=""
